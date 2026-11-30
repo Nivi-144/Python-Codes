@@ -4,7 +4,6 @@ import numpy as np  # if you use numpy
 import matplotlib.pyplot as plt  # if you use plots
 
 
-#Load the Dataset
 import pandas as pd
 # Load the dataset
 df = pd.read_csv('/kaggle/input/dataset-for-predicting-watering-the-plants/TARP.csv')
